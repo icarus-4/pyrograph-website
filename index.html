@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pyrograph: Laser Engraving Studio</title>
+<meta name="description" content="Open every laser design you've bought, watch it burn on real wood, check it fits your laser, then send it off in a tap. For iPhone and iPad.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0d0c0b">
+<!-- When the app is live, add: <meta name="apple-itunes-app" content="app-id=APP_ID"> -->
+<meta property="og:site_name" content="Pyrograph: Laser Engraving Studio">
+<meta property="og:title" content="Pyrograph: Laser Engraving Studio">
+<meta property="og:description" content="Watch every laser design burn before you send it.">
+<meta property="og:image" content="https://pyrograph.theivies.in/icon-512.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <div class="board" aria-hidden="true">
+    <svg viewBox="0 0 400 300">
+      <defs>
+        <clipPath id="burnt">
+          <rect class="reveal" x="0" y="104" width="400" height="92" style="transform-box: fill-box; transform-origin: top;"></rect>
+        </clipPath>
+        <path id="heart" d="M200 250 C120 190 70 150 70 105 C70 70 98 48 130 48 C158 48 182 64 200 88 C218 64 242 48 270 48 C302 48 330 70 330 105 C330 150 280 190 200 250 Z"></path>
+      </defs>
+      <use href="#heart" class="cut"></use>
+      <g clip-path="url(#burnt)">
+        <use href="#heart" class="burned" transform="translate(200 150) scale(0.45) translate(-200 -150)"></use>
+      </g>
+      <circle class="dot" cx="200" cy="104" r="3.2" style="--travel: 91px;"></circle>
+    </svg>
+  </div>
+  <div class="eyebrow">Laser engraving studio · iPhone and iPad</div>
+  <h1>Make it<br><em>glow.</em></h1>
+  <p>Open every design you've bought, watch it burn on real wood, check it fits your laser, then send it off in a tap.</p>
+  <span class="get soon">Coming soon to the App Store</span>
+  <p class="get-note">Free to download · iOS 18 or later</p>
+</div></header>
+<main>
+  <ul class="chips" aria-label="Files Pyrograph opens">
+    <li>SVG</li><li>DXF</li><li>PDF</li><li>AI</li><li>LightBurn</li><li>PNG</li><li>JPG</li><li>ZIP bundles</li>
+  </ul>
+  <div class="grid">
+    <div class="card"><strong class="title">Watch it burn.</strong> Every design plays out line by line on birch, walnut, slate, leather or acrylic, so you know what you'll get before you press start.</div>
+    <div class="card"><strong class="title">Made for your laser.</strong> xTool, Glowforge, Creality, Sculpfun, Atomstack, Ortur, OMTech and more. Pyrograph checks every design against your bed.</div>
+    <div class="card"><strong class="title">Ready for the shop.</strong> Fill a sheet, keep the settings that worked, turn photos into engravings and price your pieces.</div>
+  </div>
+  <div class="card safety"><strong class="title">Safety first.</strong> Stay with your laser while it runs, keep the air moving, and never burn vinyl or PVC.</div>
+  <p><a href="/support/">Get help</a> · <a href="/privacy/">Privacy Policy</a></p>
+</main>
+<footer>© 2026 Ivies</footer>
+</body>
+</html>
